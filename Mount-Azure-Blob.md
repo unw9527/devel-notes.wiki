@@ -23,7 +23,7 @@ authType SAS
 ```
 
 Note:
-- **Important:** Do NOT include the quotation mark of the SAS token in the config.
+- **Important: Do NOT include the quotation mark of the SAS token in the config.**
 - The suffix of the config file is `.cfg`.
 - Choose `authType` that suits your need. It does not have to be SAS. Refer to [this example](https://github.com/Azure/azure-storage-fuse/blob/master/connection.cfg) for the supported authorization types.
 - Though the official tutorial claims that using `export AZURE_ACCOUNT_NAME=...` will also work, I found that in reality, it often fails. Therefore, it is recommended to use the config file.
@@ -49,7 +49,7 @@ blobfuse <your blob mount point> --tmp-path=<path to your cache folder> --config
 ```
 
 ## Troubleshooting
-There should not be trouble if following the steps above. But in case there is, you might find yourself creating failed mount points which can neither be accessed or removed (even with `sudo`). The simplest way to solve this is to restart your machine:
+There should not be trouble if following the steps above. But in case there is, you might find yourself creating "failed" mount points which can neither be accessed nor removed (even with `sudo`). The simplest way to resolve this is to restart your machine:
 ```bash
 sudo shutdown -r now
 ```

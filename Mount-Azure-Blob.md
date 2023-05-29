@@ -39,7 +39,7 @@ chown +R <user name>:<group name> </data0/your-cache-folder>
 
 The group name is usually the same as the user name, but you can check it with
 ```bash
-id -gn username
+id -gn <your user name>
 ```
 
 ## Mount the blob

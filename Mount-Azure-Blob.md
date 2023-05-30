@@ -43,7 +43,6 @@ id -gn <your user name>
 ```
 
 ## Mount the blob
-Now you can mount the blob using
 ```bash
 blobfuse <your blob mount point> --tmp-path=<path to your cache folder> --config-file=<path to your config file>
 ```

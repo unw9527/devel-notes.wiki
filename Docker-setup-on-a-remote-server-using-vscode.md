@@ -6,10 +6,10 @@
     * Map your host files to the container by adding `-v <host directory>:<container directory>`. You can add multiple mappings.
     *  `--ulimit memlock=-1 --ulimit stack=67108864 --net=host --ipc=host`
 
-After starting the container, you can use the docker extension to attach the shell to vscode. It will create a new window for the container. Then you can save the workspace as a shortcut locally. Next time when you log in, you can just click the shortcut.
+*After starting the container, you can use the docker extension to attach the shell to vscode. It will create a new window for the container. Then you can save the workspace as a shortcut locally. Next time when you log in, you can just click the shortcut.*
 
 ## Notes on the arguments
-You can add more arguments when creating the container. An example can be found here.
+You can add more arguments when creating the container. An example can be found [here](https://github.com/unw9527/devel-notes/blob/main/docker-run.sh).
 
 Explanation:
 * `-d`: This flag stands for "detached" mode, which means the container runs in the background and doesn't attach to your current terminal session. It allows you to continue using your terminal while the container runs.

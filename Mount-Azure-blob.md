@@ -34,12 +34,12 @@ Note:
     - The space of the mount point of this folder needs to be sufficient as azure CLI might cache large files in this folder.
     - If you cache this file in a data mount point (e.g. `/data0`), make sure you have the ownership of the cache folder. Normally, data mount points belong to `root`. You can change the ownership using `chown`. Example:
 ```bash
-chown +R <user name>:<group name> <path to your cache folder>
+chown +R <username>:<group name> <path to your cache folder>
 ```
 
-The group name is usually the same as the user name, but you can check it with
+The group name is usually the same as the username, but you can check it with
 ```bash
-id -gn <your user name>
+id -gn <your username>
 ```
 
 ## Mount the blob

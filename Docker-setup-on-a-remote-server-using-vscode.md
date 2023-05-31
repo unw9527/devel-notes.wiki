@@ -23,7 +23,7 @@ curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.li
 sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit
 sudo systemctl restart docker
 ```
-And it will work. *Note:* The installation guide from Nvidia official website [does not work](https://github.com/NVIDIA/nvidia-docker/issues/1238)
+And it will work. *Note:* The installation guide from Nvidia official website [does not work](https://github.com/NVIDIA/nvidia-docker/issues/1238).
 
 ## Notes on the arguments
 You can add more arguments when creating the container. An example can be found [here](https://github.com/unw9527/devel-notes/blob/main/docker-run.sh).

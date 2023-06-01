@@ -1,7 +1,7 @@
 ## Use rsa
 1. `ssh-keygen -t rsa`. Skip this step if you have already generated a public rsa on your local machine.
 2. If you have the directory `.ssh` under your home folder on the remote server, skip this step. Otherwise, create it.
-3. `scp ~/.ssh/id_rsa.pub <USER NAME>@<IP OF SERVER>:～/.ssh/authorized_keys`
+3. `scp ~/.ssh/id_rsa.pub <USERNAME>@<IP OF SERVER>:～/.ssh/authorized_keys`
 
 Done.
 

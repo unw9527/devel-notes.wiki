@@ -10,7 +10,7 @@ If you have the identity file, simply put it in `~/.ssh`. Then modify `~/.ssh/co
 
 ```cfg
 Host a100-dev
-  HostName <IP OF THE SERVER>
+  HostName <SERVER IP>
   User <USERNAME>
   Port <PORT NUMBER>
   IdentityFile ~/.ssh/a100.key

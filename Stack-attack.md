@@ -21,4 +21,4 @@ In other words, we are **scraping together scattered code snippets** to fulfill 
 
 
 ## Side notes
-Remember that `ret` will pop the address of the next gadget off the stack and jump to it. Therefore, when executing the chain of gadgets, the stack pointer (`rsp`) is incrementing. Specifically, it will always points to the next address on stack when the current gadget is executing.
+Remember that `ret` will **pop the address of the next gadget off the stack and jump to it**. Therefore, when executing the chain of gadgets, the stack pointer (`rsp`) is incrementing. Specifically, it will always points to the next address on stack when the current gadget is executing.

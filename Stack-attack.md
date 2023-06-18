@@ -21,8 +21,4 @@ In other words, we are **scraping together scattered code snippets** to fulfill 
 
 
 ## Side notes
-Remember that `ret` does two things: 
-1. reads the four-byte value at the top of the stack, and sets the instruction pointer to that value.
-2. increases the stack pointer value by four.
-
-Therefore, when executing the chain of gadgets, the stack pointer is incrementing. Specifically, it will always points to the next address on stack when the current gadget is executing.
+Remember that `ret` will pop the address of the next gadget off the stack and jump to it. Therefore, when executing the chain of gadgets, the stack pointer (`rsp`) is incrementing. Specifically, it will always points to the next address on stack when the current gadget is executing.

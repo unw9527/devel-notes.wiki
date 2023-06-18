@@ -19,9 +19,9 @@ Software list:
 * texlive
 
 ### Sogou Pinyin 
-1. Download the deb file from Sogou and then `sudo dpkg -i sogoupinyin_<VERSION>_amd64.deb`
-2. In `Setting/Region and language/Manage or Remove install languages`, change input source from `ibus` to `fcitx4
-3. **Important**: download dependencies by `sudo apt install libqt5qml5 libqt5quick5 libqt5quickwidgets5 qml-module-qtquick2 && apt install libgsettings-qt1`. May need to reboot to make it work
+1. Download the deb file from Sogou and then `sudo dpkg -i sogoupinyin_<VERSION>_amd64.deb`.
+2. In `Setting/Region and language/Manage or Remove install languages`, change the input source from `ibus` to `fcitx4`.
+3. **Important**: download dependencies by `sudo apt install libqt5qml5 libqt5quick5 libqt5quickwidgets5 qml-module-qtquick2 && apt install libgsettings-qt1`. May need to reboot to make an effect.
 
 ### Clash
 `clash-for-windows x86 Linux` should work. 

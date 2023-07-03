@@ -23,14 +23,24 @@ Software list:
 * VLC (media player)
 * Libreoffice
 * texlive
+* gcc
 
 ### Clash
 `clash-for-windows x86 Linux` should work. 
 
 ### Sogou Pinyin 
-1. Download the deb file from Sogou and then `sudo dpkg -i sogoupinyin_<VERSION>_amd64.deb`.
+1. Download the deb file from Sogou and then run
+```bash
+sudo dpkg -i sogoupinyin_<VERSION>_amd64.deb
+```
+
 2. In `Setting/Region and language/Manage or Remove install languages`, change the input source from `ibus` to `fcitx4`.
-3. **Important**: download dependencies by `sudo apt install libqt5qml5 libqt5quick5 libqt5quickwidgets5 qml-module-qtquick2 && apt install libgsettings-qt1`. May need to reboot to make an effect.
+3. **Important**: download dependencies by 
+```bash
+sudo apt install libqt5qml5 libqt5quick5 libqt5quickwidgets5 qml-module-qtquick2 && apt install libgsettings-qt1
+```
+
+May need to reboot to make an effect.
 
 ### flameshot
 This software has bugs when your screen resolution is not FHD. But overall, it is good. Add a custom shortcut in the keyboard setting using the command `flameshot gui` to enable the screenshot shortcut.
@@ -42,3 +52,29 @@ sudo apt install libreoffice-gtk3
 sudo apt purge libreoffice-gtk2 libreoffice-gtk
 ```
 to fix it.
+
+### gcc
+If you run `sudo apt-get install gcc`, you might suffer from the following error:
+```text
+Err:1 http://security.ubuntu.com/ubuntu jammy-updates/main amd64 linux-libc-dev amd64 5.15.0-75.82
+  404  Not Found [IP: 91.189.91.38 80]
+E: Failed to fetch http://security.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_5.15.0-75.82_amd64.deb  404  Not Found [IP: 91.189.91.38 80]
+E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+```
+
+This can be solved by adding a DNS server from Alibaba. Open your DNS setting by
+```bash
+sudo vi /etc/resolv.conf
+```
+
+Then add Ali server inside:
+```text
+nameserver 223.5.5.5  
+nameserver 223.6.6.6
+```
+
+Refresh:
+```bash
+sudo apt-get update
+```
+Then try `sudo apt-get install gcc` again.

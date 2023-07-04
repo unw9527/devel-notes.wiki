@@ -80,4 +80,4 @@ sudo apt-get update
 Then try `sudo apt-get install gcc` again.
 
 ## Mount Google Drive
-https://zhuanlan.zhihu.com/p/586709597
+https://blog.csdn.net/weixin_44543418/article/details/115469309

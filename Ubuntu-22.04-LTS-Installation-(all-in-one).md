@@ -85,5 +85,5 @@ https://blog.csdn.net/weixin_44543418/article/details/115469309
 ## Toggle dark mode (22.04 LTS only)
 From reddit:
 1. Add [this file](https://github.com/unw9527/devel-notes/blob/main/change-theme.sh) into `~/.local/bin`. 
-2. Edit the file to add the name of your GTK3 theme
-3. Add your Gnome shortcut, have the command be `change-theme.sh`
+2. Edit the file to add the name of your GTK3 theme. Give execution permission to this script.
+3. Add your Gnome shortcut, have the command be `change-theme.sh`.

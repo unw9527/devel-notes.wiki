@@ -79,6 +79,14 @@ sudo apt-get update
 ```
 Then try `sudo apt-get install gcc` again.
 
+### Wechat
+1. https://blog.csdn.net/a772304419/article/details/128084376
+2. To make the font bigger, run 
+```bash
+WINEPREFIX=~/.deepinwine/Deepin-WeChat deepin-wine6-stable winecfg
+```
+and adjust the screen resolution under the "Graphics" section.
+
 ## Mount Google Drive
 https://blog.csdn.net/weixin_44543418/article/details/115469309
 

@@ -34,8 +34,8 @@ Software list:
 sudo dpkg -i sogoupinyin_<VERSION>_amd64.deb
 ```
 
-2. In `Setting/Region and language/Manage or Remove install languages`, change the input source from `ibus` to `fcitx4`.
-3. **Important**: download dependencies by 
+1. In `Setting/Region and language/Manage or Remove install languages`, change the input source from `ibus` to `fcitx4`.
+1. **Important**: download dependencies by 
 ```bash
 sudo apt install libqt5qml5 libqt5quick5 libqt5quickwidgets5 qml-module-qtquick2 && sudo apt install libgsettings-qt1
 ```
@@ -81,16 +81,22 @@ Then try `sudo apt-get install gcc` again.
 
 ### Wechat
 1. https://blog.csdn.net/a772304419/article/details/128084376
-2. To make the font bigger, run 
+1. To make the font bigger, run 
 ```bash
 WINEPREFIX=~/.deepinwine/Deepin-WeChat deepin-wine6-stable winecfg
 ```
 and adjust the screen resolution under the "Graphics" section.
+
+### Easyconnect
+1. Download the latest Easyconnect deb file from the official website. Try to install. If there is an error such as "the file is not supported", try the following steps.
+1. Download the folder at https://github.com/unw9527/devel-notes/tree/main/easyconnect.
+1. Put your Easyconnect deb file into the folder you just download.
+1. Execute `install.sh`.
 
 ## Mount Google Drive
 https://blog.csdn.net/weixin_44543418/article/details/115469309
 
 ## Toggle dark mode (22.04 LTS only)
 1. Add [this file](https://github.com/unw9527/devel-notes/blob/main/change-theme.sh) into `~/.gsettings` (create one if it does not exist). 
-2. Edit the file to add the name of your GTK3 theme. Give execution permission to this script.
-3. Add your Gnome shortcut, have the command be `/home/change-theme.sh`.
+1. Edit the file to add the name of your GTK3 theme. Give execution permission to this script.
+1. Add your Gnome shortcut, have the command be `/home/change-theme.sh`.

@@ -24,6 +24,7 @@ Software list:
 * Libreoffice
 * texlive
 * gcc
+* ddc Control (in Snap Store; for adjusting external monitor brightness)
 
 ### Clash
 `clash-for-windows x86 Linux` should work. 

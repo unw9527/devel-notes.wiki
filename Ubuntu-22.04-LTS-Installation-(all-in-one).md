@@ -101,3 +101,10 @@ https://blog.csdn.net/weixin_44543418/article/details/115469309
 1. Add [this file](https://github.com/unw9527/devel-notes/blob/main/change-theme.sh) into `~/.gsettings` (create one if it does not exist). 
 1. Edit the file to add the name of your GTK3 theme. Give execution permission to this script.
 1. Add your Gnome shortcut, have the command be `/home/change-theme.sh`.
+
+## Misc
+- If Evince fails to open links in PDF, try this:
+```text
+sudo ln -s /etc/apparmor.d/usr.bin.evince /etc/apparmor.d/disable/ 
+sudo apparmor_parser -R /etc/apparmor.d/disable/usr.bin.evince
+```

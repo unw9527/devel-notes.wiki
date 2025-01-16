@@ -1,3 +1,6 @@
+> [!CAUTION]  
+> (Update: 01/25) Use Overleaf if possible. Otherwise, use a Linux machine. The installation of some packages (e.g. rubber) on MacOS sucks.
+
 The official recommendation for tex on MacOS is MacTex, which is an all-in-one distribution. However, the size of MacTex is **over 5GB** in 2023, and it is still growing.
 
 For normal usage, most likely many packages in MacTex will not be used even once, let alone the giant pile of documentations for each of these packages. Then why bother downloading this bulk version?
